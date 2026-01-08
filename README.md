@@ -1,16 +1,21 @@
-## Hi there 👋
+# 👋 Hi, I'm Sly (slythegod😎🤟🏽)
 
-<!--
-**slythegod/slythegod** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎮 **Core Gamer**  
+💻 **Developer (Vibe Coder 😅)**  
+🎨 **Creator**
 
-Here are some ideas to get you started:
+I enjoy building things, experimenting with ideas, and gaming when it’s time to chill.  
+Always learning, always vibing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔗 Connect with Me
+
+- 🕹️ **Call of Duty**: slythegod 
+- 🐦 **X (Twitter)**: https://x.com/gracedSly  
+- 📧 **Email**: gracedsly@gmail.com
+
+---
+
+> “Code hard. Game harder. Create freely.”
+> 
